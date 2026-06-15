@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vishnu Bansal | Data Analyst & Automation Expert</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CANVAS for particles -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">VB<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:vishnubansal043@gmail.com" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Hello, I'm</p>
+      <h1 class="hero-name">Vishnu Bansal</h1>
+      <div class="hero-role">
+        <span class="role-static">I build </span>
+        <span class="role-typed" id="typed"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">Data Analyst & Automation Expert based in Ajmer, Rajasthan. I turn complex data into smart systems — FMS, CRM, ERP, HR automation & AI workflows.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">90%</span><span class="stat-label">Manual Work Reduced</span></div>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-ring ring1"></div>
+      <div class="avatar-ring ring2"></div>
+      <div class="avatar-ring ring3"></div>
+      <img src="photo.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+      <div class="floating-badge badge1"><span>📊</span> Power BI</div>
+      <div class="floating-badge badge2"><span>⚡</span> GAS</div>
+      <div class="floating-badge badge3"><span>🤖</span> AI</div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a detail-oriented <strong>Data Analyst & MIS Executive</strong> with a passion for uncovering meaningful insights from complex datasets and building automation systems that actually make people's work easier.</p>
+          <p>From integrating ERP systems with Google Sheets via Python, to building full HR software with payroll automation, I specialize in end-to-end solutions using <strong>Google Apps Script, Python, Power BI, and Excel</strong>.</p>
+          <p>Currently at <strong>Suraksha Pack Pvt. Ltd., Ajmer</strong> — where I've reduced manual data entry by 90% and achieved 100% system adoption across all teams.</p>
+          <div class="about-links">
+            <a href="https://linkedin.com/in/vishnu-bansal-7835a2245" target="_blank" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/VishuBansal" target="_blank" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card glass">
+            <div class="info-icon">🎓</div>
+            <div>
+              <div class="info-title">MBA</div>
+              <div class="info-sub">Jaipur National University</div>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">📍</div>
+            <div>
+              <div class="info-title">Ajmer, Rajasthan</div>
+              <div class="info-sub">Available for Remote Work</div>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">🏆</div>
+            <div>
+              <div class="info-title">Currently at</div>
+              <div class="info-sub">Suraksha Pack Pvt. Ltd.</div>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">💼</div>
+            <div>
+              <div class="info-title">Open to Freelance</div>
+              <div class="info-sub">GAS, Automation, Data</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2>What I Work With</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group glass tilt-card">
+          <div class="skill-group-icon">📊</div>
+          <h3>Data & Analytics</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Advanced Excel</span>
+            <span class="skill-tag">Vlookup / Index Match</span>
+            <span class="skill-tag">Macros & VBA</span>
+            <span class="skill-tag">Google Sheets</span>
+            <span class="skill-tag">Power BI</span>
+            <span class="skill-tag">Google Looker Studio</span>
+            <span class="skill-tag">SQL Workbench</span>
+          </div>
+        </div>
+        <div class="skill-group glass tilt-card">
+          <div class="skill-group-icon">⚙️</div>
+          <h3>Automation & Dev</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Google Apps Script</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">App Sheet</span>
+            <span class="skill-tag">FMS / SMS</span>
+            <span class="skill-tag">Push Notifications</span>
+            <span class="skill-tag">AI Workflow</span>
+          </div>
+        </div>
+        <div class="skill-group glass tilt-card">
+          <div class="skill-group-icon">🔗</div>
+          <h3>Integration & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">ERP Integration</span>
+            <span class="skill-tag">Oracle DB</span>
+            <span class="skill-tag">WhatsApp API</span>
+            <span class="skill-tag">Email Automation</span>
+            <span class="skill-tag">Google Forms</span>
+            <span class="skill-tag">PDF Generation</span>
+            <span class="skill-tag">QR Code Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proficiency bars -->
+      <div class="proficiency">
+        <h3 class="prof-title">Core Proficiency</h3>
+        <div class="prof-grid">
+          <div class="prof-item">
+            <div class="prof-label"><span>Google Apps Script</span><span>95%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="95"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>Advanced Excel / VBA</span><span>92%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="92"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>Power BI / Looker Studio</span><span>88%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="88"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>Python</span><span>80%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="80"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>JavaScript</span><span>78%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="78"></div></div>
+          </div>
+          <div class="prof-item">
+            <div class="prof-label"><span>SQL</span><span>75%</span></div>
+            <div class="prof-bar"><div class="prof-fill" data-w="75"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Experience</span>
+        <h2>Work History</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass tilt-card">
+            <div class="timeline-header">
+              <div>
+                <h3>MIS Executive</h3>
+                <p class="company">Suraksha Pack Pvt. Ltd. · Ajmer</p>
+              </div>
+              <span class="timeline-date">Sep 2024 – Present</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Built customized FMS — reduced manual data entry by <strong>90%</strong></li>
+              <li>Engineered ERP + Google Sheets integration via Python — cut data consolidation by <strong>70%</strong></li>
+              <li>Designed comprehensive HR software: attendance, payroll, leave — reduced payroll errors by <strong>95%</strong></li>
+              <li>Achieved <strong>100% adoption rate</strong> across all teams through guided onboarding</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass tilt-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Data Analyst</h3>
+                <p class="company">Gemco Designes · Sitapura, Jaipur</p>
+              </div>
+              <span class="timeline-date">Feb 2024 – Aug 2024</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Improved forecast accuracy by <strong>30%</strong> using advanced Excel & Google Sheets</li>
+              <li>Designed automated dashboards in Power BI, Excel & Google Sheets</li>
+              <li>Optimized reporting workflows — reduced manual effort by <strong>80%</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass tilt-card">
+            <div class="timeline-header">
+              <div>
+                <h3>MIS Executive</h3>
+                <p class="company">Surge Alloys India Pvt. Ltd. · Ajmer</p>
+              </div>
+              <span class="timeline-date">May 2022 – Feb 2024</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Delivered FMS, Help Ticket, Leave Request & Production Management systems</li>
+              <li>Streamlined PO processing — cut admin workload by <strong>70%</strong></li>
+              <li>Built bulk QR code generation system in Google Sheets</li>
+              <li>Trained all employees on new systems for smooth adoption</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Projects</span>
+        <h2>Featured Work</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">01</div>
+          <div class="project-icon">👥</div>
+          <h3>Workforce Management Automation</h3>
+          <p>End-to-end system covering Shift Roster, Leave Management, Attendance Tracking, Salary Calculation & Automated Greetings.</p>
+          <div class="project-highlights">
+            <span>Python → SQL → Google Sheets pipeline</span>
+            <span>Auto salary slips via Email & WhatsApp</span>
+            <span>Late arrival & early exit alerts</span>
+          </div>
+          <div class="project-tags">
+            <span>Python</span><span>GAS</span><span>Google Sheets</span><span>WhatsApp API</span>
+          </div>
+          <div class="project-date">March 2025</div>
+        </div>
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">02</div>
+          <div class="project-icon">🚚</div>
+          <h3>Transporter Bidding & Dispatch App</h3>
+          <p>Web app that streamlines transporter selection — from rate submission to sealed bidding to automated PO delivery via WhatsApp.</p>
+          <div class="project-highlights">
+            <span>Sealed bid system (revealed after window closes)</span>
+            <span>Auto PO generation & delivery</span>
+            <span>WhatsApp notifications to transporters</span>
+          </div>
+          <div class="project-tags">
+            <span>GAS</span><span>HTML/CSS</span><span>Google Sheets</span><span>WhatsApp</span>
+          </div>
+          <div class="project-date">June 2025</div>
+        </div>
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">03</div>
+          <div class="project-icon">🔄</div>
+          <h3>ERP Data Integration & Reporting</h3>
+          <p>Python pipeline extracting from Oracle ERP into Google Sheets, integrated with Looker Studio for real-time interactive dashboards.</p>
+          <div class="project-highlights">
+            <span>Oracle ERP → Google Sheets automation</span>
+            <span>Real-time Looker Studio dashboards</span>
+            <span>Zero manual data transfer</span>
+          </div>
+          <div class="project-tags">
+            <span>Python</span><span>Oracle DB</span><span>Looker Studio</span><span>GAS</span>
+          </div>
+          <div class="project-date">August 2025</div>
+        </div>
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">04</div>
+          <div class="project-icon">📦</div>
+          <h3>OrderFlow Pro CRM</h3>
+          <p>Full-featured CRM web app with React/Vite frontend and Google Apps Script backend for managing orders, invoices & customer data.</p>
+          <div class="project-highlights">
+            <span>React + GAS architecture</span>
+            <span>Payment tracking & invoice generation</span>
+            <span>Deployed on Cloudflare Pages</span>
+          </div>
+          <div class="project-tags">
+            <span>React</span><span>GAS</span><span>Google Sheets</span><span>Cloudflare</span>
+          </div>
+          <div class="project-date">2025</div>
+        </div>
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">05</div>
+          <div class="project-icon">🚗</div>
+          <h3>Vehicle Inspection System</h3>
+          <p>118-column GAS web app with role-based access, client-side image compression, PDF support and real-time dispatch tracking.</p>
+          <div class="project-highlights">
+            <span>Role-based access control</span>
+            <span>Canvas API image compression</span>
+            <span>PDF + image upload support</span>
+          </div>
+          <div class="project-tags">
+            <span>GAS</span><span>JavaScript</span><span>Google Drive</span><span>PDF-lib</span>
+          </div>
+          <div class="project-date">2024</div>
+        </div>
+
+        <div class="project-card glass tilt-card reveal">
+          <div class="project-num">06</div>
+          <div class="project-icon">🔔</div>
+          <h3>FCM Push Notification System</h3>
+          <p>Firebase Cloud Messaging integration across multiple GAS apps — Gate Pass, Roll Orders & more — with role-based notification routing.</p>
+          <div class="project-highlights">
+            <span>Multi-app FCM integration</span>
+            <span>Role-based notification triggers</span>
+            <span>PWA hosted on GitHub Pages</span>
+          </div>
+          <div class="project-tags">
+            <span>Firebase</span><span>GAS</span><span>PWA</span><span>JavaScript</span>
+          </div>
+          <div class="project-date">2024</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (Freelance) -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Services</span>
+        <h2>What I Can Build For You</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass reveal">
+          <div class="service-icon">📊</div>
+          <h3>Data Analytics & Dashboards</h3>
+          <p>Power BI, Looker Studio, Google Sheets dashboards with real-time data — so you always know what's happening in your business.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">⚡</div>
+          <h3>Google Sheets Web Apps</h3>
+          <p>Full custom web applications using Google Apps Script with Sheets as backend — attendance, inventory, CRM, FMS & more.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🤖</div>
+          <h3>Business Automation</h3>
+          <p>End-to-end automation: email, WhatsApp, PDF generation, ERP integration, payroll — eliminate repetitive work forever.</p>
+        </div>
+        <div class="service-card glass reveal">
+          <div class="service-icon">🔗</div>
+          <h3>ERP & System Integration</h3>
+          <p>Connect your ERP, SQL database, or any system to Google Workspace using Python + GAS pipelines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / Contact</span>
+        <h2>Let's Work Together</h2>
+        <p class="section-desc">Have a project in mind? I'm available for freelance work. Let's build something great.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item glass">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:vishnubansal043@gmail.com" class="contact-value">vishnubansal043@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-label">Phone / WhatsApp</div>
+              <a href="tel:+917062288882" class="contact-value">+91 7062288882</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <a href="https://linkedin.com/in/vishnu-bansal-7835a2245" target="_blank" class="contact-value">vishnu-bansal-7835</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-icon">🐱</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <a href="https://github.com/VishuBansal" target="_blank" class="contact-value">VishuBansal</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g. Rahul Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="rahul@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service">
+              <option value="">Select a service...</option>
+              <option>Google Sheets Web App</option>
+              <option>Data Dashboard</option>
+              <option>Business Automation</option>
+              <option>ERP Integration</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message 🚀</button>
+          <p class="form-note">I typically respond within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">VB<span class="dot">.</span></div>
+      <p>Vishnu Bansal © 2025 · Built with ❤️ in Ajmer</p>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
